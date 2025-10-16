@@ -57,16 +57,12 @@ git add .
 En esta **circunstacia el comando git add sería opcional**; pues, no hay archivos nuevos que gestionar, solo archivos modificados.
 
 12. Ejecutar el comando
-
 git commit -a -m "segundo commit"
-
 13. Ejecutar el comando
-
-```
 git push
-```
-
 14. Verificar que el repositorio en su cuenta de github esté actualizado.
+<img width="832" height="325" alt="image" src="https://github.com/user-attachments/assets/d8719d13-296e-463f-9891-0eb64d1d1cf1" />
+
 
 15. Crear un proyecto con el **IDE de programación Netbeans**, llamado proyecto02, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
 16. En la clase de Java creada mediante el proyecto de Netbeans, agregar el siguiente texto, para que se presente al ejecutar el programa:
