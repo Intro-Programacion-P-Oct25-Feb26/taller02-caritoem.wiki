@@ -8,9 +8,9 @@ En el presente repositorio realizar la siguientes tareas:
 1. Clonar (git clone) el repositorio en sus máquinas personales; usar git-bash
 <img width="1886" height="1171" alt="image" src="https://github.com/user-attachments/assets/c57ebb64-5c46-4bdd-aa73-5afdbf79fa22" />
 
-
-
 2. Crear un proyecto con el **IDE de programación Netbeans**, llamado **proyecto01**, el proyecto debe **ser ubicado en la carpeta** creada mediante el proceso de clonación.
+<img width="1715" height="994" alt="image" src="https://github.com/user-attachments/assets/16314fec-f69e-4367-bd5f-c8fb2cc772c1" />
+
 3. En la clase Java (.java) creada mediante el proyecto de Netbeans, agregar el siguiente texto, **dentro del método main**, para que se presente dicha información al ejecutar el programa:
 
 ```
