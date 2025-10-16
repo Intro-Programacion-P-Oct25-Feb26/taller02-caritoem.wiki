@@ -62,15 +62,15 @@ git commit -a -m "segundo commit"
 git push
 14. Verificar que el repositorio en su cuenta de github esté actualizado.
 <img width="832" height="325" alt="image" src="https://github.com/user-attachments/assets/d8719d13-296e-463f-9891-0eb64d1d1cf1" />
-
+(equivocacion de nombre en lugar de segundo se puso tercer)
 
 15. Crear un proyecto con el **IDE de programación Netbeans**, llamado proyecto02, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
 16. En la clase de Java creada mediante el proyecto de Netbeans, agregar el siguiente texto, para que se presente al ejecutar el programa:
-
-```
 Ejemplo dos básico de Java
 Versionado a través de Git
 Manejado desde GitHub
+<img width="1650" height="987" alt="image" src="https://github.com/user-attachments/assets/cce7b4a3-17ad-45e3-908c-37716668d0b0" />
+
 Además se usar GitHubClassroom
 ```
 
