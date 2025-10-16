@@ -13,18 +13,14 @@ En el presente repositorio realizar la siguientes tareas:
 
 3. En la clase Java (.java) creada mediante el proyecto de Netbeans, agregar el siguiente texto, **dentro del método main**, para que se presente dicha información al ejecutar el programa:
 <img width="1102" height="167" alt="image" src="https://github.com/user-attachments/assets/805879ba-2d58-4664-a990-9264ffd1dffe" />
-```
 Ejemplo básico de Java
 Versionado a través de Git
 Manejado desde GitHub
-```
-  Recuerde usar la sentencia
-
-```java
+Recuerde usar la sentencia
+java
 System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado desde GitHub");
-```
-
 4. Regresar al git-bash (verificar que estemos dentro de la carpeta clonada, pwd)
+<img width="813" height="281" alt="image" src="https://github.com/user-attachments/assets/da5757fd-b4e9-4ff9-8193-980c4faf4857" />
 5. Ejecutar el comando
 
 ```
