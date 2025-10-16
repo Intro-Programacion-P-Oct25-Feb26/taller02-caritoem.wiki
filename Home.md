@@ -28,10 +28,9 @@ git status
 Analizar la salida en consola
 
 6. Ejecutar el comando
-
-```
 git add .
-```
+<img width="758" height="84" alt="image" src="https://github.com/user-attachments/assets/05f0bb44-bedb-47a4-aa1c-52bfc83a728f" />
+
 
 7. Ejecutar el comando
 
