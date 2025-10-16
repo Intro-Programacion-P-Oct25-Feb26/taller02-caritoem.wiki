@@ -83,10 +83,8 @@ git add .
 
 
 20. Ejecutar el comando
-
-```
 git commit -a -m "tercer commit, trabajando con Git y GitHubClassroom"
-```
+<img width="992" height="350" alt="image" src="https://github.com/user-attachments/assets/22aefa85-bcce-4dc2-bdc0-eb07d72f0f99" />
 
 21. Ejecutar el comando
 
