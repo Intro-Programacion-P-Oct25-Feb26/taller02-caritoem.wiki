@@ -49,11 +49,10 @@ Ejemplo de Java
 Manejado desde GitHub
 Versionado a través de Git
 Creado por <ubicar su usuario de github>
-```
+<img width="1010" height="124" alt="image" src="https://github.com/user-attachments/assets/d5d4be70-9aba-4648-ad95-5bbcf95f0baf" />
+
 
 11. Ejecutar el comando
-
-```
 git add .
 ```
 En esta **circunstacia el comando git add sería opcional**; pues, no hay archivos nuevos que gestionar, solo archivos modificados.
