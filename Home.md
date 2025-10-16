@@ -72,21 +72,15 @@ Manejado desde GitHub
 <img width="1650" height="987" alt="image" src="https://github.com/user-attachments/assets/cce7b4a3-17ad-45e3-908c-37716668d0b0" />
 
 Además se usar GitHubClassroom
-```
 
 17. Regresar al git-bash (verificar que estemos dentro de la carpeta clonada)
 18. Ejecutar el comando
-
-```
 git status
-```
 Analizar la salida en consola
-
 19. Ejecutar el comando
-
-```
 git add .
-```
+<img width="946" height="288" alt="image" src="https://github.com/user-attachments/assets/ee15d45c-49dc-4064-9096-62511a11e75b" />
+
 
 20. Ejecutar el comando
 
