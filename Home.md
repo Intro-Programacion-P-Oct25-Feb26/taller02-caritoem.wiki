@@ -12,7 +12,7 @@ En el presente repositorio realizar la siguientes tareas:
 <img width="1715" height="994" alt="image" src="https://github.com/user-attachments/assets/16314fec-f69e-4367-bd5f-c8fb2cc772c1" />
 
 3. En la clase Java (.java) creada mediante el proyecto de Netbeans, agregar el siguiente texto, **dentro del método main**, para que se presente dicha información al ejecutar el programa:
-
+<img width="1102" height="167" alt="image" src="https://github.com/user-attachments/assets/805879ba-2d58-4664-a990-9264ffd1dffe" />
 ```
 Ejemplo básico de Java
 Versionado a través de Git
