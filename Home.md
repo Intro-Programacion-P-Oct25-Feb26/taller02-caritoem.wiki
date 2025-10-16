@@ -96,15 +96,12 @@ git push
 # Cambio en GitHub
 * Este cambio fue hecho directamente en GitHub
 <img width="1525" height="263" alt="image" src="https://github.com/user-attachments/assets/8ccb8a03-d67d-4fb7-8eb5-14441bda3136" />
-
 * Haz Commit del cambio directamente en la interfaz web de GitHub (usando el botón "Commit changes")
 * **Atención**: El repositorio en GitHub tiene un commit que tu máquina local aún no tiene.
-
 24. Sincronizar cambios a la Máquina Local (Usando git pull)
 * Regresar a Git-Bash en tu máquina local (dentro de la carpeta clonada)
 * Analizar la salida en consola: Git mostrará que ha descargado un commit y ha fusionado (merged) los cambios en tu rama local.
-
 25. Verificar la integración del Cambio
-
 * Abrir el archivo README.md y verificar que la línea que agregaste en GitHub
 * Este cambio fue hecho directamente en GitHub
+<img width="1396" height="712" alt="image" src="https://github.com/user-attachments/assets/67832cb4-02ab-4a10-bb25-df3c553a9e87" />
