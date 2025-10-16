@@ -87,22 +87,16 @@ git commit -a -m "tercer commit, trabajando con Git y GitHubClassroom"
 <img width="992" height="350" alt="image" src="https://github.com/user-attachments/assets/22aefa85-bcce-4dc2-bdc0-eb07d72f0f99" />
 
 21. Ejecutar el comando
-
-```
 git push
-```
 22. Verificar que el repositorio en su cuenta de **GitHub** esté actualizado.
-
 23. Simular un cambio remoto, para ello se generará un cambio directo en la plataforma GitHub
-
 * Localiza el archivo README.md
 * Haz clic en el ícono de edición (lápiz) para modificar el archivo directamente en GitHub.
 * Agrega una línea de texto simple, como:
-
-```md
 # Cambio en GitHub
 * Este cambio fue hecho directamente en GitHub
-```
+<img width="1525" height="263" alt="image" src="https://github.com/user-attachments/assets/8ccb8a03-d67d-4fb7-8eb5-14441bda3136" />
+
 * Haz Commit del cambio directamente en la interfaz web de GitHub (usando el botón "Commit changes")
 * **Atención**: El repositorio en GitHub tiene un commit que tu máquina local aún no tiene.
 
