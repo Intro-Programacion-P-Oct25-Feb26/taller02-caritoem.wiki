@@ -70,8 +70,8 @@ Ejemplo dos básico de Java
 Versionado a través de Git
 Manejado desde GitHub
 <img width="1650" height="987" alt="image" src="https://github.com/user-attachments/assets/cce7b4a3-17ad-45e3-908c-37716668d0b0" />
-
 Además se usar GitHubClassroom
+<img width="1616" height="949" alt="image" src="https://github.com/user-attachments/assets/5437ac2f-e2ed-43bb-ab78-fe8bdcdc9969" />
 
 17. Regresar al git-bash (verificar que estemos dentro de la carpeta clonada)
 18. Ejecutar el comando
