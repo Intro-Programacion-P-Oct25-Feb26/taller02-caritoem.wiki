@@ -31,12 +31,9 @@ Analizar la salida en consola
 git add .
 <img width="758" height="84" alt="image" src="https://github.com/user-attachments/assets/05f0bb44-bedb-47a4-aa1c-52bfc83a728f" />
 
-
 7. Ejecutar el comando
-
-```
 git commit -a -m "primer commit"
-```
+<img width="758" height="251" alt="image" src="https://github.com/user-attachments/assets/9c797908-3b8c-4d24-b9c7-721230ae730b" />
 
 8. Ejecutar el comando
 
