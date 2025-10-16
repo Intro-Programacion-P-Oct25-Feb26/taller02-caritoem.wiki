@@ -44,8 +44,7 @@ Es posible que deba usar el proceso de autenticación con el token (creado previ
 9. Verificar que el repositorio en su cuenta de GitHub esté actualizado; en caso de no estar actualizado, **debe revisar los casos previos**.
 
 10. Regresar al IDE Netbeans, en su máquina persona y modificar la clase de Java creada en el proyecto de Netbeans, con el siguiente texto, para que se muestre cuando se ejecute el programa:
-
-```
+<img width="1882" height="416" alt="image" src="https://github.com/user-attachments/assets/547833aa-4d73-4f8c-ac79-2e734e9644ff" />
 Ejemplo de Java
 Manejado desde GitHub
 Versionado a través de Git
